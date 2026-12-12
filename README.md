@@ -1,5 +1,5 @@
 # YouTube Plus (ex. YTLite)
-A flexible enhancer for YouTube on iOS, featuring over hundred customizable options.
+A flexible enhancer for YouTube on iOS, featuring over one hundred customizable options.
 
 ## Table of Contents
 - [Screenshots](#screenshots)
@@ -38,7 +38,7 @@ A flexible enhancer for YouTube on iOS, featuring over hundred customizable opti
 ## Main Features
 <li>Download videos, audio (including audio track selection), thumbnails, posts, and profile pictures</li>
 <li>Copy video, comment, and post information</li>
-<li>Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and as use Shorts-only mode</li>
+<li>Interface customization: Remove feed elements, reorder tabs, enable OLED mode, and use Shorts-only mode</li>
 <li>Player settings: Gestures, default quality, preferred audio track</li>
 <li>Save, Load and Restore settings. Clear cache once or automatically on app startup</li>
 <li>Built-in SponsorBlock</li>
@@ -60,9 +60,9 @@ A flexible enhancer for YouTube on iOS, featuring over hundred customizable opti
 ## Reviews
 Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbreak.com/blog/youtube-plus/
 
-## How to build a YouTube Plus app using Github actions
+## How to build a YouTube Plus app using GitHub Actions
 > [!NOTE]
-> If this your first time, complete following steps before starting:
+> If this is your first time, complete the following steps before starting:
 >
 > 1. Fork this repository using the fork button on the top right
 > 2. On your forked repository, go to **Repository Settings** > **Actions**, enable **Read and Write** permissions.
@@ -94,7 +94,7 @@ Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbrea
     <li>Click the <strong>Run workflow</strong> button located on the right side.</li>
     <li>Mark or unmark the tweaks you want to integrate. Learn more about them in the <a href="#tweak-integration-details">Tweak Integration Details</a> section.</li>
     <li>Prepare a decrypted .ipa file <em>(we cannot provide this due to legal reasons)</em>, then upload it to a file provider (e.g., filebin.net, filemail.com, or Dropbox is recommended). Paste the URL of the decrypted IPA file in the provided field.</li>
-    <li>Upload your beta tweak file to a file provider and paste direct link to the <strong>URL to the YouTube Plus tweak file</strong> field. You can also change the BundleID and Display Name if desired.</li>
+    <li>Upload your beta tweak file to a file provider and paste a direct link into the <strong>URL to the YouTube Plus tweak file</strong> field. You can also change the BundleID and Display Name if desired.</li>
     <li><strong>NOTE:</strong> Make sure to provide a direct download link to the file, not a link to a webpage. Otherwise, the process will fail.</li>
     <li>Make sure all inputs are correct, then click <strong>Run workflow</strong> to start the process.</li>
     <li>Wait for the build to finish. You can download the YouTube Plus app from the releases section of your forked repo. (If you can't find the releases section, go to your forked repo and add /releases to the URL, i.e., github.com/user/YTLite/releases.)</li>
@@ -132,7 +132,7 @@ Review by [@qbap](https://github.com/qbap) on ONE Jailbreak: https://onejailbrea
 
 <details>
   <summary>YouQuality</summary>
-  <p>YouQuality is a tweak developed by <a href="https://github.com/PoomSmart">PoomSmart</a> that allows to view and change video quality directly from the video overlay.</p>
+  <p>YouQuality is a tweak developed by <a href="https://github.com/PoomSmart">PoomSmart</a> that allows users to view and change video quality directly from the video overlay.</p>
   <p><strong>YouQuality can be enabled</strong> in the <strong>Video overlay</strong> section under <strong>YouTube settings</strong>.</p>
   <p>Source code and additional information are available <a href="https://github.com/PoomSmart/YouQuality">in PoomSmart's GitHub repository</a>.</p>
 </details>
